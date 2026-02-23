@@ -6,6 +6,8 @@ A social hangout app to post spontaneous plans and connect with people nearby.
 <img width="1154" height="526" alt="image" src="https://github.com/user-attachments/assets/b7c8bf05-74f2-402a-bbeb-147e8cbacf71" />
 <img width="1317" height="727" alt="image" src="https://github.com/user-attachments/assets/85824d74-4748-4884-8035-79181af3dfff" />
 <img width="1182" height="694" alt="image" src="https://github.com/user-attachments/assets/9ad5edc3-8cc0-4755-814a-8eb632c03d94" />
+<img width="1262" height="675" alt="image" src="https://github.com/user-attachments/assets/034d6a1f-5000-4e31-a885-1efa4f991e77" />
+
 
 
 
@@ -47,4 +49,4 @@ npm run dev
 - Event photo uploads
 - Event detail page
 - User profiles
-- Location-based filtering
+- Frontend tweaks 
