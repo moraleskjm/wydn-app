@@ -1,0 +1,45 @@
+.events-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+}
+
+.events-header {
+    text-align: center;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.events-header h2 {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text);
+}
+
+.events-header p {
+    font-size: 15px;
+    color: var(--text-muted);
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+}
+
+.no-events {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 16px;
+    grid-column: 1 / -1;
+    margin-top: 80px;
+}
+
+.error {
+    color: #e53935;
+    text-align: center;
+    margin-bottom: 16px;
+}
